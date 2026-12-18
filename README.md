@@ -2,19 +2,19 @@
 
 ## Setup
 
-Add this bundle in your ```sculpin.json``` file:
+Add this bundle in your ```composer.json``` file:
 
 ```json
 {
     // ...
     "require": {
         // ...
-        "mavimo/sculpin-redirect-bundle": "@dev"
+        "opdavies/sculpin-redirect-bundle": "@dev"
     }
 }
 ```
 
-and install this bundle running ```sculpin update```.
+and install this bundle running ```composer update```.
 
 Now you can register the bundle in ```SculpinKernel``` class available on ```app/SculpinKernel.php``` file:
 
